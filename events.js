@@ -24,6 +24,11 @@ const EVENTS = [
   { date:'2026-09-25',
     title:'SeniorSecured Cyber Safety Presentation',
     venue:'Foothill College', city:'Los Altos Hills, CA' },
+  { date:'2026-12-17',
+    title:'SeniorSecured Cyber Safety Presentation',
+    venue:"San Mateo County Sheriff's Office", city:'Redwood City, CA',
+    address:'330 Bradford St, Redwood City, CA 94063',
+    note:'330 Bradford St' },
   { date:'TBA',
     title:'Next SeniorSecured training' }
 ];
